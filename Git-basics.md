@@ -29,12 +29,5 @@ where your message is the short summary of what changes you have made. Please ma
 `git push`
 
 After you enter your GitHub account details, it will push your changes to GitHub. It is possible that someone else added some changes after you pulled last time, in which case git will not let you push. In that case, you need to pull again, and then push.
-However, at this stage, you may get a **conflict**. Conflict is a situation where two teammates have been changing the same file. In that case, you need to go to the file where the conflict happened (git is going to tell you which file that is), find the conflict which is going to look something like following
-
-`"<<<<<<< HEAD:file.txt
-Hello world
-=======
-Goodbye
->>>>>>> 77976da35a11db4580b80ae27e8d65caf5208086:file.txt"`
-
-and manually resolve the conflict. After you resolved it, make a new commit and try pushing again. 
+However, at this stage, you may get a **conflict**. Conflict is a situation where two teammates have been changing the same file. In that case, you need to go to the file where the conflict happened (git is going to tell you which file that is), find the conflict (it starts with the < signs, then a word "HEAD", and different changes are separated by = signs)
+and manually resolve it. After you resolved it, make a new commit and try pushing again. 
