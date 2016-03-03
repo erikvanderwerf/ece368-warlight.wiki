@@ -31,3 +31,21 @@ where your message is the short summary of what changes you have made. Please ma
 After you enter your GitHub account details, it will push your changes to GitHub. It is possible that someone else added some changes after you pulled last time, in which case git will not let you push. In that case, you need to pull again, and then push.
 However, at this stage, you may get a **conflict**. Conflict is a situation where two teammates have been changing the same file. In that case, you need to go to the file where the conflict happened (git is going to tell you which file that is), find the conflict (it starts with the < signs, then a word "HEAD", and different changes are separated by = signs)
 and manually resolve it. After you resolved it, make a new commit and try pushing again. 
+
+# Branches
+Branches are something like different versions of the project. We have a branch called **master**, which contains a fully functional project, and should not be updated that often (basically we update it only when we have a new release). A branch called **development** is used to put all of our codes together, and no one should be writing any new code while being on the **development** branch (unless it is some minor change for which you know that it is not going to break anything). Finally, there are our separate branches, that we work on, and which can be added/deleted as we go.
+
+First of all, if you want to check the status of your current work, you type:
+
+`git status`
+
+This command shows you which branch you are on, as well as which files have been changed since your last commit. If you want to switch to another branch that already exists you type:
+
+`git checkout name_of_the_branch`
+
+Note:In order to switch branches, you need to have all of your changes either committed.
+
+If you want to create a new branch you type:
+
+`git checkout -b name_of_the_new_branch`
+
