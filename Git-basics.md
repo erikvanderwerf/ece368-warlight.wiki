@@ -63,10 +63,14 @@ First step is merging development to your branch. Firstly, check that you are on
 If there are any conflicts, resolve them and push your changes.
 After that, you change your branch to development and pull the changes that have been done to the branch in the meantime.
 
-`git checkout development   
-git pull`
+```
+git checkout development
+git pull
+```
 
 Finally, you merge your branch to development, make sure that there are no conflicts (there should not be any as you already resolved them on your branch), and push.
 
-`git merge name_of_your_branch    
-git push`.
+```
+git merge name_of_your_branch    
+git push
+```
