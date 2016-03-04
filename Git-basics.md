@@ -49,3 +49,26 @@ If you want to create a new branch you type:
 
 `git checkout -b name_of_the_new_branch`
 
+Once the new branch is created, it is created only on your machine, but in the GitHub repository. In order to push the branch to the repository, you execute the command:
+
+`git push --set-upstream origin name_of_the_new_branch`
+
+## Merging
+
+Once you are satisfied with the changes you made, you want to merge the changes to **development** branch. 
+First step is merging development to your branch. Firstly, check that you are on your branch, and type:
+
+`git merge development`
+
+If there are any conflicts, resolve them and push your changes.
+After that, you change your branch to development and pull the changes that have been done to the branch in the meantime.
+
+`git checkout development
+
+git pull`
+
+Finally, you merge your branch to development, make sure that there are no conflicts (there should not be any as you already resolved them on your branch), and push.
+
+`git merge name_of_your_branch
+
+git push`.
