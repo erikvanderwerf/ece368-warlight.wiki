@@ -74,3 +74,27 @@ Finally, you merge your branch to development, make sure that there are no confl
 git merge name_of_your_branch    
 git push
 ```
+
+# Potentially useful commands
+
+## Adding more files to your commit
+
+If you made a commit, but you forgot to add something to it, you can do the following:
+```
+git commit -m 'initial commit'
+git add forgotten_file
+git commit --amend
+```
+
+## Throwing away not committed stuff
+If after your last commit you messed up something and you want to go back to the stage of your last commit you execute the following command:
+```
+git reset --hard
+```
+Note: be careful with this one because the changes cannot be retrieved.
+
+## Checking commits of the others
+A command that is going to list you the commits that have been made on the branch that you are on is the following:
+`git log`
+
+It gives you a lot of information that can be used with some more complex git commands, which you can always google (such as commit id)
