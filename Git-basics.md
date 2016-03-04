@@ -69,6 +69,5 @@ git pull`
 
 Finally, you merge your branch to development, make sure that there are no conflicts (there should not be any as you already resolved them on your branch), and push.
 
-`git merge name_of_your_branch
-
+`git merge name_of_your_branch'\n'
 git push`.
